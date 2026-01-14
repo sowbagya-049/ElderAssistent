@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    android:gravity="center"
+    tools:context=".activities.MainActivity">
+
+    <!-- App Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voice Assistant"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Status Display -->
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready to help"
+        android:textSize="20sp"
+        android:textColor="#34495E"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="@drawable/bg_status"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Step Counter (hidden initially) -->
+    <TextView
+        android:id="@+id/tv_step_counter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Step 1 of 4"
+        android:textSize="18sp"
+        android:textColor="#7F8C8D"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Instruction Display (Large, clear text) -->
+    <TextView
+        android:id="@+id/tv_instruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap the button below and say what you need help with"
+        android:textSize="24sp"
+        android:textColor="#2C3E50"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/bg_instruction"
+        android:layout_marginBottom="32dp"
+        android:minHeight="150dp" />
+
+    <!-- Main Listen Button (Large, high contrast) -->
+    <Button
+        android:id="@+id/btn_listen"
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:text="TAP TO SPEAK"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_button_primary"
+        android:layout_marginBottom="24dp"
+        android:elevation="8dp" />
+
+    <!-- Guidance Control Buttons (Hidden initially) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <!-- Next Step Button -->
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="NEXT"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_button_success"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone" />
+
+        <!-- Repeat Button -->
+        <Button
+            android:id="@+id/btn_repeat"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="REPEAT"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_button_info"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone" />
+
+        <!-- Cancel Button -->
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="CANCEL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_button_danger"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- Help Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Say 'help' to hear available commands"
+        android:textSize="16sp"
+        android:textColor="#95A5A6"
+        android:gravity="center"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
+
+    <!--
+    UI DESIGN NOTES FOR ELDERLY USERS:
+    1. Extra large text (24sp for instructions, 22sp for buttons)
+    2. High contrast colors (dark text on light background)
+    3. Large touch targets (minimum 70dp height for buttons)
+    4. Clear spacing between elements (24dp margins)
+    5. Simple, uncluttered layout
+    6. Minimal screens - everything on one page
+    7. Bold text for emphasis
+    8. Clear visual feedback for button states
+    -->
